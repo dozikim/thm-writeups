@@ -104,16 +104,17 @@ The browser renders it as a live link, proving HTML Injection.
 
 **Answer: `HTML_INJ3CTI0N`** — note the zero `0` before the final `N`. One walkthrough spells it `HTML_INJ3CTION` (letter `O`); two of three sources agree on the `0` spelling, so that is the verified form.
 
-## Answers summary
+## All Questions & Answers
 
 | Task | Question | Answer |
 |------|----------|--------|
-| 1 | Component rendered by the browser | `Front End` (Client-Side) |
+| 1 | What component is rendered by the browser? / How do websites work? | `Front End` (Client-Side) |
 | 2 | Fix the broken cat image | `HTMLHERO` |
-| 2 | Add a dog image | `DOGHTML` |
-| 3 | Change demo text to "Hack the Planet" | `JSISFUN` |
-| 4 | Password hidden in the source code | `testpasswd` |
-| 5 | Inject HTML link to hacker.com | `HTML_INJ3CTI0N` |
+| 2 | Add a dog image on line 11 | `DOGHTML` |
+| 3 | Change demo text to "Hack the Planet" with JavaScript | `JSISFUN` |
+| 3 | Add a button that changes the element's text to "Button Clicked" | No answer needed — add `<button onclick='document.getElementById("demo").innerHTML = "Button Clicked";'>Click Me!</button>` |
+| 4 | What is the password hidden in the source code? | `testpasswd` |
+| 5 | Inject HTML — submit a link to hacker.com instead of a plain name | `HTML_INJ3CTI0N` |
 
 This room's "flags" are short lab answers, not `THM{...}` flags.
 
