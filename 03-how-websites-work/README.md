@@ -1,5 +1,7 @@
 # How Websites Work
 
+![03 How Websites Work](../assets/how-websites-work.jpg)
+
 - **Room:** https://tryhackme.com/room/howwebsiteswork
 - **Difficulty:** Easy
 - **Type:** Premium walkthrough — Pre-Security path, "How the Web Works" section
@@ -126,6 +128,3 @@ This room's "flags" are short lab answers, not `THM{...}` flags.
 ## Sources
 
 - Official room: https://tryhackme.com/room/howwebsiteswork
-- Electronics Reference walkthrough: How Websites Work
-- Kumaratul Jaiswal / Hacking Truth walkthrough
-- Mohamed Hamdi walkthrough on Medium: How the Web Works
