@@ -126,13 +126,22 @@ Then in ZAP:
 3. **Scripts** tab — **Passive Rules** — find and enable `HUNT.py`.
 4. HUNT now passively scans sites you browse for SQLi, LFI, RFI, SSRF and others.
 
-## Answers summary
+## All Questions & Answers
 
-| Question | Answer |
-|----------|--------|
-| What does ZAP stand for? | `Zed Attack Proxy` |
-| What IP do we use for the proxy? | `127.0.0.1` |
-| DVWA brute-force password | `password` |
+| Task | Question | Answer |
+|------|----------|--------|
+| 1 | What does ZAP stand for? | `Zed Attack Proxy` |
+| 1 | Connect to the TryHackMe network and deploy the machine. Once deployed, visit the web application | No answer needed — deploy DVWA and visit `http://MACHINE_IP` |
+| 2 | I've read the task. | No answer needed — checkbox, mark as read |
+| 3 | Install ZAP on an operating system of your choice! | No answer needed — `sudo apt install zaproxy` |
+| 3 | Open OWASP ZAP, ready to follow along with this room. | No answer needed — open ZAP |
+| 4 | Set up Ajax Spider | No answer needed — install HTMLUnit, select HtmlUnit in AJAX Spider |
+| 5 | What IP do we use for the proxy? | `127.0.0.1` |
+| 6 | Try scanning the DVWA web application as an authenticated user. | No answer needed — log in as `admin` / `password`, set DVWA security to Low, pass `PHPSESSID` to ZAP HTTP Sessions |
+| 7 | Try brute-forcing the DVWA web application. | No answer needed — Forced Browse Site with a wordlist |
+| 8 | Use ZAP to bruteforce the DVWA 'brute-force' page. What's the password? | `password` |
+| 9 | Set up HUNT on your Zap application to automatically perform passive scans on sites you visit! | No answer needed — install Python Scripting + Community Scripts, enable `HUNT.py` under Passive Rules |
+| 10 | Check out the additional reading material. | No answer needed — read the links |
 
 This room has **no `THM{...}` flags** — only these 3 text answers are graded; the other tasks are "do it / I've read it" checkboxes. DVWA credentials used in the room are `admin` / `password`.
 
