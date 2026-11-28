@@ -1,5 +1,7 @@
 # What is Networking?
 
+![04 What Is Networking](../assets/what-is-networking.jpg)
+
 - **Room:** https://tryhackme.com/room/whatisnetworking
 - **Difficulty:** Easy · 60 min
 - **Type:** Theory + interactive browser simulations — Pre Security Learning Path, Network Fundamentals module
@@ -92,20 +94,21 @@ ping -c 4 8.8.8.8
 
 Join the **Intro to LAN** room (next room: DHCP, switches, routers, topologies) and mark done. No answer needed.
 
-## Answers summary
+## All Questions & Answers
 
 | Task | Question | Answer |
 |------|----------|--------|
-| 1 | Key term for connected devices | `Network` |
-| 2 | Inventor of the World Wide Web | `Tim Berners-Lee` |
-| 3 | What does "IP" stand for? | `Internet Protocol` |
-| 3 | Each section of an IP address is called | `Octet` |
-| 3 | How many sections does an IP address have? | `4` |
-| 3 | What does "MAC" stand for? | `Media Access Control` |
-| 3 | MAC-spoofing lab flag | `THM{YOU_GOT_ON_TRYHACKME}` |
-| 4 | What protocol does ping use? | `ICMP` |
-| 4 | Syntax to ping 10.10.10.10 | `ping 10.10.10.10` |
-| 4 | Flag from pinging 8.8.8.8 | `THM{I_PINGED_THE_SERVER}` |
+| 1 | What is the key term for connected devices? | `Network` |
+| 1 | Who invented the World Wide Web? | `Tim Berners-Lee` |
+| 2 | What does "IP" stand for? | `Internet Protocol` |
+| 2 | Each section of an IP address is called | `Octet` |
+| 2 | How many sections does an IP address have? | `4` |
+| 2 | What does "MAC" stand for? | `Media Access Control` |
+| 2 | MAC-spoofing lab flag | `THM{YOU_GOT_ON_TRYHACKME}` |
+| 3 | What protocol does ping use? | `ICMP` |
+| 3 | What is the syntax to ping 10.10.10.10? | `ping 10.10.10.10` |
+| 3 | Flag from pinging 8.8.8.8 | `THM{I_PINGED_THE_SERVER}` |
+| 4 | Continue your learning — join the Intro to LAN room | No answer needed — mark done and continue |
 
 ## Key takeaways
 
@@ -118,5 +121,3 @@ Join the **Intro to LAN** room (next room: DHCP, switches, routers, topologies) 
 ## Sources
 
 - Official room: https://tryhackme.com/room/whatisnetworking
-- Electronics Reference walkthrough: What is Networking?
-- Yeshwanth P walkthrough on Medium: Exploring the Fundamentals of Networking
