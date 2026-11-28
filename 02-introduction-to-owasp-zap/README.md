@@ -1,5 +1,7 @@
 # Introduction to OWASP ZAP
 
+![02 Introduction To Owasp Zap](../assets/owasp-zap.jpg)
+
 - **Room:** https://tryhackme.com/room/learnowaspzap
 - **Difficulty:** Easy
 - **Type:** Walkthrough — tool basics, hands-on with a live lab
@@ -145,6 +147,3 @@ This room has **no `THM{...}` flags** — only these 3 text answers are graded; 
 ## Sources
 
 - Official room: https://tryhackme.com/room/learnowaspzap
-- Rudra Sarkar walkthrough on Medium: Introduction to OWASP ZAP
-- samael0x4 walkthrough on Medium: TryHackMe OWASP ZAP
-- Qiita walkthrough: Introduction to OWASP ZAP
