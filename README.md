@@ -22,4 +22,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 4 | What is Networking? | Easy | [04-what-is-networking](./04-what-is-networking/) |
 | 5 | Pentesting Fundamentals | Easy | [05-pentesting-fundamentals](./05-pentesting-fundamentals/) |
 
+## Batch 2
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 6 | Offensive Security Intro | Easy | [06-offensive-security-intro](./06-offensive-security-intro/) |
+| 7 | Defensive Security Intro | Easy | [07-defensive-security-intro](./07-defensive-security-intro/) |
+| 8 | Careers in Cyber | Easy | [08-careers-in-cyber](./08-careers-in-cyber/) |
+| 9 | Putting it all together | Easy | [09-putting-it-all-together](./09-putting-it-all-together/) |
+| 10 | DNS in Detail | Easy | [10-dns-in-detail](./10-dns-in-detail/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
