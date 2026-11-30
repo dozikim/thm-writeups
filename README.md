@@ -32,4 +32,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 9 | Putting it all together | Easy | [09-putting-it-all-together](./09-putting-it-all-together/) |
 | 10 | DNS in Detail | Easy | [10-dns-in-detail](./10-dns-in-detail/) |
 
+## Batch 3
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 11 | HTTP in Detail | Easy | [11-http-in-detail](./11-http-in-detail/) |
+| 12 | Cheese CTF | Easy | [12-cheese-ctf](./12-cheese-ctf/) |
+| 13 | Lookup | Medium | [13-lookup](./13-lookup/) |
+| 14 | Billing | Medium | [14-billing](./14-billing/) |
+| 15 | Cryptography Basics | Easy | [15-cryptography-basics](./15-cryptography-basics/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
