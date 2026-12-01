@@ -42,4 +42,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 14 | Billing | Medium | [14-billing](./14-billing/) |
 | 15 | Cryptography Basics | Easy | [15-cryptography-basics](./15-cryptography-basics/) |
 
+## Batch 4
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 16 | Web Application Basics | Easy | [16-web-application-basics](./16-web-application-basics/) |
+| 17 | Bypass Really Simple Security | Easy | [17-bypass-really-simple-security](./17-bypass-really-simple-security/) |
+| 18 | Linux Fundamentals Part 1 | Easy | [18-linux-fundamentals-part-1](./18-linux-fundamentals-part-1/) |
+| 19 | Metasploit: Introduction | Easy | [19-metasploit-introduction](./19-metasploit-introduction/) |
+| 20 | Vulnerabilities 101 | Easy | [20-vulnerabilities-101](./20-vulnerabilities-101/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
