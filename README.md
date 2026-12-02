@@ -52,4 +52,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 19 | Metasploit: Introduction | Easy | [19-metasploit-introduction](./19-metasploit-introduction/) |
 | 20 | Vulnerabilities 101 | Easy | [20-vulnerabilities-101](./20-vulnerabilities-101/) |
 
+## Batch 5
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 21 | Red Team OPSEC | Easy | [21-red-team-opsec](./21-red-team-opsec/) |
+| 22 | Digital Forensics Case B4DM755 | — | [22-digital-forensics-case-b4dm755](./22-digital-forensics-case-b4dm755/) |
+| 23 | Silver Platter | Medium | [23-silver-platter](./23-silver-platter/) |
+| 24 | Windows Threat Detection 1 | Easy | [24-windows-threat-detection-1](./24-windows-threat-detection-1/) |
+| 25 | Roundcube: CVE-2025-49113 | — | [25-roundcube-cve-2025-49113](./25-roundcube-cve-2025-49113/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
