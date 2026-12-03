@@ -62,4 +62,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 24 | Windows Threat Detection 1 | Easy | [24-windows-threat-detection-1](./24-windows-threat-detection-1/) |
 | 25 | Roundcube: CVE-2025-49113 | — | [25-roundcube-cve-2025-49113](./25-roundcube-cve-2025-49113/) |
 
+## Batch 6
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 26 | File and Hash Threat Intel | — | [26-file-and-hash-threat-intel](./26-file-and-hash-threat-intel/) |
+| 27 | Ice | Easy | [27-ice](./27-ice/) |
+| 28 | Post-Exploitation Basics | Easy | [28-post-exploitation-basics](./28-post-exploitation-basics/) |
+| 29 | Linux Privilege Escalation | — | [29-linux-privilege-escalation](./29-linux-privilege-escalation/) |
+| 30 | Security Principles | — | [30-security-principles](./30-security-principles/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
