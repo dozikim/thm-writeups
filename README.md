@@ -72,4 +72,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 29 | Linux Privilege Escalation | — | [29-linux-privilege-escalation](./29-linux-privilege-escalation/) |
 | 30 | Security Principles | — | [30-security-principles](./30-security-principles/) |
 
+## Batch 7
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 31 | Memory Analysis Introduction | — | [31-memory-analysis-introduction](./31-memory-analysis-introduction/) |
+| 32 | Defensive Security Intro | Easy | [32-defensive-security-intro-qr](./32-defensive-security-intro-qr/) |
+| 33 | Linux Logging for SOC | — | [33-linux-logging-for-soc](./33-linux-logging-for-soc/) |
+| 34 | Advent of Cyber Prep Track | — | [34-advent-of-cyber-prep-track](./34-advent-of-cyber-prep-track/) |
+| 35 | Defensive Security Intro | Easy | [35-defensive-security-intro-exp](./35-defensive-security-intro-exp/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
