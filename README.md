@@ -82,4 +82,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 34 | Advent of Cyber Prep Track | — | [34-advent-of-cyber-prep-track](./34-advent-of-cyber-prep-track/) |
 | 35 | Defensive Security Intro | Easy | [35-defensive-security-intro-exp](./35-defensive-security-intro-exp/) |
 
+## Batch 8
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 36 | SOC Role in Blue Team | Easy | [36-socroleinblueteam](./36-socroleinblueteam/) |
+| 37 | IDOR - Santa's Little IDOR | Easy | [37-idor-aoc2025-zl6MywQid9](./37-idor-aoc2025-zl6MywQid9/) |
+| 38 | Splunk Basics - Did you SIEM? | Easy | [38-splunkforloganalysis-aoc2025-x8fj2k4rqp](./38-splunkforloganalysis-aoc2025-x8fj2k4rqp/) |
+| 39 | Phishing - Merry Clickmas | — | [39-phishing-aoc2025-h2tkye9fzU](./39-phishing-aoc2025-h2tkye9fzU/) |
+| 40 | Linux CLI - Shells Bells | Easy | [40-linuxcli-aoc2025-o1fpqkvxti](./40-linuxcli-aoc2025-o1fpqkvxti/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
