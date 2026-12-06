@@ -2,7 +2,8 @@
 
 ![44 Security Analyst Intro](../assets/jrsecanalystintrouxo.jpg)
 
-- **Room:** https://tryhackme.com/room/jrsecanalystintrouxo
+- **Room:** https://tryhackme.com/room/securityanalystintroda
+- **Note:** This room was formerly listed under the `jrsecanalystintrouxo` slug.
 - **Difficulty:** Easy (Beginner) — not stated on the room page; described as a beginner room in walkthroughs and the first room of the SOC Level 1 path
 - **Type:** SOC Level 1 introduction — guided reading, an interactive journal, and a simulated SIEM lab in a static site (no machine to deploy, no terminal needed)
 - **Creator:** Not stated on the room page
@@ -120,4 +121,4 @@ Note: the question list above follows the live official room page (fetched 6 Dec
 
 ## Sources
 
-- Official room: https://tryhackme.com/room/jrsecanalystintrouxo
+- Official room: https://tryhackme.com/room/securityanalystintroda
