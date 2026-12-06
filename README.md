@@ -92,4 +92,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 39 | Phishing - Merry Clickmas | — | [39-phishing-aoc2025-h2tkye9fzU](./39-phishing-aoc2025-h2tkye9fzU/) |
 | 40 | Linux CLI - Shells Bells | Easy | [40-linuxcli-aoc2025-o1fpqkvxti](./40-linuxcli-aoc2025-o1fpqkvxti/) |
 
+## Batch 9
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 41 | AI in Security - old sAInt nick | Easy | [41-AIforcyber-aoc2025-y9wWQ1zRgB](./41-AIforcyber-aoc2025-y9wWQ1zRgB/) |
+| 42 | Malware Analysis - Egg-xecutable | Easy | [42-malware-sandbox-aoc2025-SD1zn4fZQt](./42-malware-sandbox-aoc2025-SD1zn4fZQt/) |
+| 43 | React2Shell: CVE-2025-55182 | — | [43-react2shellcve202555182](./43-react2shellcve202555182/) |
+| 44 | Security Analyst Intro | Easy | [44-jrsecanalystintrouxo](./44-jrsecanalystintrouxo/) |
+| 45 | XSS | Easy | [45-xss](./45-xss/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
