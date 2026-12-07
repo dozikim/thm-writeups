@@ -102,4 +102,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 44 | Security Analyst Intro | Easy | [44-jrsecanalystintrouxo](./44-jrsecanalystintrouxo/) |
 | 45 | XSS | Easy | [45-xss](./45-xss/) |
 
+## Batch 10
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 46 | Network Traffic Basics | — | [46-networktrafficbasics](./46-networktrafficbasics/) |
+| 47 | XSS - Merry XSSMas | Easy | [47-xss-aoc2025-c5j8b1m4t6](./47-xss-aoc2025-c5j8b1m4t6/) |
+| 48 | Passwords - A Cracking Christmas | Easy | [48-attacks-on-ecrypted-files-aoc2025-asdfghj123](./48-attacks-on-ecrypted-files-aoc2025-asdfghj123/) |
+| 49 | SOC Alert Triaging - Tinsel Triage | Medium | [49-azuresentinel-aoc2025-a7d3h9k0p2](./49-azuresentinel-aoc2025-a7d3h9k0p2/) |
+| 50 | Prompt Injection - Sched-yule conflict | Medium | [50-promptinjection-aoc2025-sxUMnCkvLO](./50-promptinjection-aoc2025-sxUMnCkvLO/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
