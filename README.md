@@ -112,4 +112,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 49 | SOC Alert Triaging - Tinsel Triage | Medium | [49-azuresentinel-aoc2025-a7d3h9k0p2](./49-azuresentinel-aoc2025-a7d3h9k0p2/) |
 | 50 | Prompt Injection - Sched-yule conflict | Medium | [50-promptinjection-aoc2025-sxUMnCkvLO](./50-promptinjection-aoc2025-sxUMnCkvLO/) |
 
+## Batch 11
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 51 | YARA Rules - YARA mean one! | Easy | [51-yara-aoc2025-q9w1e3y5u7](./51-yara-aoc2025-q9w1e3y5u7/) |
+| 52 | Network Discovery - Scan-ta Clause | Easy | [52-networkservices-aoc2025-jnsoqbxgky](./52-networkservices-aoc2025-jnsoqbxgky/) |
+| 53 | Phishing - Phishmas Greetings | Easy | [53-spottingphishing-aoc2025-r2g4f6s8l0](./53-spottingphishing-aoc2025-r2g4f6s8l0/) |
+| 54 | Revenge | Medium | [54-revenge](./54-revenge/) |
+| 55 | Security Engineer Intro | — | [55-securityengineerintro](./55-securityengineerintro/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
