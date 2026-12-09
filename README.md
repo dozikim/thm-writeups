@@ -122,4 +122,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 54 | Revenge | Medium | [54-revenge](./54-revenge/) |
 | 55 | Security Engineer Intro | — | [55-securityengineerintro](./55-securityengineerintro/) |
 
+## Batch 12
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 56 | Search Skills | Easy | [56-searchskills](./56-searchskills/) |
+| 57 | Obfuscation - The Egg Shell File | Medium | [57-obfuscation-aoc2025-e5r8t2y6u9](./57-obfuscation-aoc2025-e5r8t2y6u9/) |
+| 58 | Forensics - Registry Furensics | Medium | [58-registry-forensics-aoc2025-h6k9j2l5p8](./58-registry-forensics-aoc2025-h6k9j2l5p8/) |
+| 59 | ICS/Modbus - Claus for Concern | Medium | [59-ICS-modbus-aoc2025-g3m6n9b1v4](./59-ICS-modbus-aoc2025-g3m6n9b1v4/) |
+| 60 | Containers - DoorDasher's Demise | Medium | [60-container-security-aoc2025-z0x3v6n9m2](./60-container-security-aoc2025-z0x3v6n9m2/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
