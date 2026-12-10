@@ -132,4 +132,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 59 | ICS/Modbus - Claus for Concern | Medium | [59-ICS-modbus-aoc2025-g3m6n9b1v4](./59-ICS-modbus-aoc2025-g3m6n9b1v4/) |
 | 60 | Containers - DoorDasher's Demise | Medium | [60-container-security-aoc2025-z0x3v6n9m2](./60-container-security-aoc2025-z0x3v6n9m2/) |
 
+## Batch 13
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 61 | CyberChef - Hoperation Save McSkidy | Medium | [61-encoding-decoding-aoc2025-s1a4z7x0c3](./61-encoding-decoding-aoc2025-s1a4z7x0c3/) |
+| 62 | Web Attack Forensics - Drone Alone | Medium | [62-webattackforensics-aoc2025-b4t7c1d5f8](./62-webattackforensics-aoc2025-b4t7c1d5f8/) |
+| 63 | Red Team Engagements | Easy | [63-redteamengagements](./63-redteamengagements/) |
+| 64 | Red Team Fundamentals | Easy | [64-redteamfundamentals](./64-redteamfundamentals/) |
+| 65 | FAT32 Analysis | Hard | [65-fat32-analysis](./65-fat32-analysis/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
