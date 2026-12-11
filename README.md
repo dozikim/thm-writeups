@@ -142,4 +142,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 64 | Red Team Fundamentals | Easy | [64-redteamfundamentals](./64-redteamfundamentals/) |
 | 65 | FAT32 Analysis | Hard | [65-fat32-analysis](./65-fat32-analysis/) |
 
+## Batch 14
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 66 | MBR and GPT Analysis | Medium | [66-mbrandgptanalysis](./66-mbrandgptanalysis/) |
+| 67 | Exploitation with cURL - Hoperation Eggsploit | Easy | [67-webhackingusingcurl-aoc2025-w8q1a4s7d0](./67-webhackingusingcurl-aoc2025-w8q1a4s7d0/) |
+| 68 | Race Conditions - Toy to The World | Easy | [68-race-conditions-aoc2025-d7f0g3h6j9](./68-race-conditions-aoc2025-d7f0g3h6j9/) |
+| 69 | Malware Analysis - Malhare.exe | Easy | [69-htapowershell-aoc2025-p2l5k8j1h4](./69-htapowershell-aoc2025-p2l5k8j1h4/) |
+| 70 | C2 Detection - Command & Carol | Medium | [70-detecting-c2-with-rita-aoc2025-m9n2b5v8c1](./70-detecting-c2-with-rita-aoc2025-m9n2b5v8c1/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
