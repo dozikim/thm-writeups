@@ -152,4 +152,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 69 | Malware Analysis - Malhare.exe | Easy | [69-htapowershell-aoc2025-p2l5k8j1h4](./69-htapowershell-aoc2025-p2l5k8j1h4/) |
 | 70 | C2 Detection - Command & Carol | Medium | [70-detecting-c2-with-rita-aoc2025-m9n2b5v8c1](./70-detecting-c2-with-rita-aoc2025-m9n2b5v8c1/) |
 
+## Batch 15
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 71 | AWS Security - S3cret Santa | Easy | [71-cloudenum-aoc2025-y4u7i0o3p6](./71-cloudenum-aoc2025-y4u7i0o3p6/) |
+| 72 | ConvertMyVideo | Medium | [72-convertmyvideo](./72-convertmyvideo/) |
+| 73 | Anonymous | Medium | [73-anonymous](./73-anonymous/) |
+| 74 | broker | Medium | [74-broker](./74-broker/) |
+| 75 | Introduction to SIEM | Easy | [75-introtosiem](./75-introtosiem/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
