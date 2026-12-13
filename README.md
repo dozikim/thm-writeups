@@ -162,4 +162,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 74 | broker | Medium | [74-broker](./74-broker/) |
 | 75 | Introduction to SIEM | Easy | [75-introtosiem](./75-introtosiem/) |
 
+## Batch 16
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 76 | Airplane | Medium | [76-airplane](./76-airplane/) |
+| 77 | Enumeration & Brute Force | Easy | [77-enumerationbruteforce](./77-enumerationbruteforce/) |
+| 78 | SOC L1 Alert Triage | Easy | [78-socl1alerttriage](./78-socl1alerttriage/) |
+| 79 | SOC L1 Alert Reporting | Easy | [79-socl1alertreporting](./79-socl1alertreporting/) |
+| 80 | Log Analysis with SIEM | Medium | [80-loganalysiswithsiem](./80-loganalysiswithsiem/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
