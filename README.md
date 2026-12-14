@@ -172,4 +172,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 79 | SOC L1 Alert Reporting | Easy | [79-socl1alertreporting](./79-socl1alertreporting/) |
 | 80 | Log Analysis with SIEM | Medium | [80-loganalysiswithsiem](./80-loganalysiswithsiem/) |
 
+## Batch 17
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 81 | Pyramid Of Pain | Easy | [81-pyramidofpainax](./81-pyramidofpainax/) |
+| 82 | Cyber Kill Chain | Easy | [82-cyberkillchainzmt](./82-cyberkillchainzmt/) |
+| 83 | Unified Kill Chain | Easy | [83-unifiedkillchain](./83-unifiedkillchain/) |
+| 84 | Cyber Kill Chain | Medium | [84-cyberkillchain](./84-cyberkillchain/) |
+| 85 | Offensive Security Intro | Easy | [85-offensivesecurityintrokKx12](./85-offensivesecurityintrokKx12/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
