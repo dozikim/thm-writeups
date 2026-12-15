@@ -182,4 +182,14 @@ Writeups are published in batches of 5 rooms per day. Each room gets its own fol
 | 84 | Cyber Kill Chain | Medium | [84-cyberkillchain](./84-cyberkillchain/) |
 | 85 | Offensive Security Intro | Easy | [85-offensivesecurityintrokKx12](./85-offensivesecurityintrokKx12/) |
 
+## Batch 18
+
+| # | Room | Difficulty | Writeup |
+|---|------|------------|---------|
+| 86 | Introduction to EDR | Easy | [86-introductiontoedrs](./86-introductiontoedrs/) |
+| 87 | Dive Into Pentesting | Easy | [87-diveintopentesting](./87-diveintopentesting/) |
+| 88 | Guided Pentest: Web | Easy | [88-guidedpentestweb](./88-guidedpentestweb/) |
+| 89 | Content Discovery | Easy | [89-contentdiscoveryx](./89-contentdiscoveryx/) |
+| 90 | Mr Robot CTF | Medium | [90-mrrobot](./90-mrrobot/) |
+
 Room links are in each writeup. All labs were done on TryHackMe's own authorised lab machines — only scan targets you are authorised to test.
